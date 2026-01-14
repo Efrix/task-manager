@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icon-app.ico" type="image/x-icon">
+    <title>Gestion de Tareas</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="header__nav">
+            <h1 class="header__title">Ingresa tu siguiente tarea</h1>
+            <button class="btn" id="add-task-btn">Agregar Tarea</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal__content">
+            <h3 class="modal__title">Opciones</h3>
+            <button id="all-task" class="btn btn--full-width">Ver más</button>
+            <button id="edit-btn" class="btn btn--full-width">Editar</button>
+            <button id="delete-btn" class="btn btn--full-width" style="background-color: #dc3545;">Eliminar</button>
+        </div>
+    </div>
+
+    <div id="add-modal" class="modal">
+        <div class="modal__content">
+            <h3 class="modal__title">Nueva Tarea</h3>
+            <input type="text" id="task-title" class="form-input" placeholder="Título">
+            <textarea id="task-desc" class="form-input form-input--textarea" placeholder="Descripción"></textarea>
+            <button id="accept-add" class="btn btn--full-width">Aceptar</button>
+            <button id="cancel-add" class="btn btn--full-width" style="background-color: #6c757d;">Cancelar</button>
+        </div>
+    </div>
+
+    <div id="edit-modal" class="modal">
+        <div class="modal__content">
+            <h3 class="modal__title">Editar Tarea</h3>
+            <input type="text" id="edit-title" class="form-input">
+            <textarea id="edit-desc" class="form-input form-input--textarea"></textarea>
+            <button id="accept-edit" class="btn btn--full-width">Guardar</button>
+            <button id="cancel-edit" class="btn btn--full-width" style="background-color: #6c757d;">Cancelar</button>
+        </div>
+    </div>
+
+    <div id="view-modal" class="modal">
+        <div class="modal__content">
+            <h2 id="view-title" class="modal__title"></h2>
+            <p id="view-desc" class="card__description" style="text-align: left; white-space: pre-wrap; margin-bottom: 20px;"></p>
+            <button id="close-view" class="btn btn--full-width">Cerrar</button>
+        </div>
+    </div>
+
+    <script type="module" src="src/scripts/app.js"></script>
+</body>
+</html>
